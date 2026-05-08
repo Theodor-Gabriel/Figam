@@ -1,0 +1,888 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Clinova AI | B2B AI Diagnostic SaaS</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="top-strip">GDPR-ready AI diagnostic support • Secure checkout • Book a demo before purchase</div>
+
+  <header class="site-header">
+    <a href="#home" class="logo" data-page="home">Clinova<span>AI</span></a>
+    <nav class="main-nav">
+      <a href="#home" data-page="home">Home</a>
+      <a href="#products" data-page="products">Solutions</a>
+      <a href="#about" data-page="about">About Us</a>
+      <div class="nav-dropdown">
+        <button class="nav-dropbtn" type="button">Contact ▾</button>
+        <div class="nav-dropdown-menu">
+          <a href="#faq" data-page="faq">FAQ</a>
+          <a href="#contact" data-page="contact">Message Us</a>
+          <a href="#return" data-page="return">Return Request</a>
+        </div>
+      </div>
+    </nav>
+    <div class="header-actions">
+      <div class="search-wrap">
+        <input id="searchInput" type="search" placeholder="Search AI diagnostic services..." aria-label="Search services" />
+        <div id="searchSuggestions" class="suggestions hidden"></div>
+      </div>
+      <button class="icon-btn" id="cartBtn" aria-label="Open cart">Cart <span id="cartCount">0</span></button>
+      <button class="btn secondary signin-header-btn" id="signinHeaderBtn" data-page="signin">Sign In</button>
+      <button class="icon-btn account-icon-btn" id="accountIconBtn" data-page="account" aria-label="Open account">
+        <span class="user-icon" aria-hidden="true"></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+
+    <section id="signin" class="page">
+      <div class="signin-layout">
+        <div class="signin-panel">
+          <a href="#home" class="logo signin-logo">Clinova<span>AI</span></a>
+          <p class="eyebrow">Secure B2B access</p>
+          <h1>Sign in to explore AI diagnostic SaaS plans.</h1>
+          <p class="hero-text">Access product information, save plans, review your cart, and continue procurement through a professional hospital-focused account experience.</p>
+          <div class="signin-trust">
+            <span>✓ Secure account access</span>
+            <span>✓ GDPR-ready procurement flow</span>
+            <span>✓ Saved products and checkout history</span>
+          </div>
+        </div>
+
+        <form id="signinForm" class="signin-card" novalidate>
+          <h2>Sign in</h2>
+          <p class="muted">Use a work email to continue.</p>
+
+          <label>Work email
+            <input name="signinEmail" type="email" placeholder="name@hospital.com" required />
+          </label>
+          <small class="signin-error"></small>
+
+          <label>Password
+            <input name="signinPassword" type="password" placeholder="Enter password" required minlength="4" />
+          </label>
+          <small class="signin-error"></small>
+
+          <button class="btn primary full" type="submit">Sign In</button>
+          <button class="btn secondary full" type="button" data-page="signup">Create New Account</button>
+          <button class="btn secondary full" type="button" data-page="home">Back to Home</button>
+          <p class="trust-note">For this prototype, any valid email and password of at least 4 characters will work.</p>
+        </form>
+      </div>
+    </section>
+
+
+    <section id="signup" class="page">
+      <div class="signin-layout">
+        <div class="signin-panel">
+          <a href="#home" class="logo signin-logo">Clinova<span>AI</span></a>
+          <p class="eyebrow">Create B2B account</p>
+          <h1>Sign up for a ClinovaAI buyer account.</h1>
+          <p class="hero-text">Create an institutional account to save AI diagnostic products, manage checkout information, and review procurement orders.</p>
+          <div class="signin-trust">
+            <span>✓ Business-only procurement account</span>
+            <span>✓ Saved products and order history</span>
+            <span>✓ Secure clinical SaaS purchasing flow</span>
+          </div>
+        </div>
+
+        <form id="signupForm" class="signin-card" novalidate>
+          <h2>Sign up</h2>
+          <p class="muted">Use institutional information for the account.</p>
+
+          <label>Full name
+            <input name="signupName" placeholder="Your name" required />
+          </label>
+          <small class="signin-error"></small>
+
+          <label>Work email
+            <input name="signupEmail" type="email" placeholder="name@hospital.com" required />
+          </label>
+          <small class="signin-error"></small>
+
+          <label>Organization
+            <input name="signupOrg" placeholder="Hospital / clinic / company" required />
+          </label>
+          <small class="signin-error"></small>
+
+          <label>Password
+            <input name="signupPassword" type="password" placeholder="Create password" required minlength="4" />
+          </label>
+          <small class="signin-error"></small>
+
+          <label>Confirm password
+            <input name="signupConfirm" type="password" placeholder="Repeat password" required minlength="4" />
+          </label>
+          <small class="signin-error"></small>
+
+          <button class="btn primary full" type="submit">Create Account</button>
+          <button class="btn secondary full" type="button" data-page="signin">Already have an account? Sign In</button>
+        </form>
+      </div>
+    </section>
+
+
+    <section id="home" class="page active">
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">AI services for hospitals, clinics, and diagnostic networks</p>
+          <h1>Improve diagnostic speed, consistency, and clinical decision confidence.</h1>
+          <p class="hero-text">Clinova AI offers B2B SaaS modules for radiology, pathology, cardiology, triage, and hospital workflow intelligence.</p>
+          <div class="hero-actions">
+            <button class="btn primary" data-page="products">Shop AI Plans</button>
+            <button class="btn secondary" id="demoToast">Request Demo</button>
+            <button class="btn dark" id="homeSigninBtn" data-page="signin">Sign In</button>
+          </div>
+          <div class="trust-row">
+            <span>✓ GDPR-ready</span>
+            <span>✓ Secure cloud</span>
+            <span>✓ Clinical workflow integration</span>
+          </div>
+        </div>
+        <div class="hero-panel">
+          <div class="scan-card">
+            <div class="scan-header">Diagnostic Confidence Monitor</div>
+            <div class="scan-visual">
+              <div class="pulse"></div>
+              <div class="bar big"></div>
+              <div class="bar"></div>
+              <div class="bar small"></div>
+            </div>
+            <div class="metric-grid">
+              <div><strong>42%</strong><span>faster review</span></div>
+              <div><strong>24/7</strong><span>AI support</span></div>
+              <div><strong>8</strong><span>SaaS plans</span></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <h2>Featured diagnostic AI categories</h2>
+        <div class="category-grid">
+          <button class="category-card" data-filter-specialty="Radiology">Radiology</button>
+          <button class="category-card" data-filter-specialty="Pathology">Pathology</button>
+          <button class="category-card" data-filter-specialty="Emergency">Emergency</button>
+          <button class="category-card" data-filter-specialty="Hospital Ops">Hospital Ops</button>
+        </div>
+      </section>
+
+      <section class="section">
+        <h2>Why hospitals choose Clinova AI</h2>
+        <div class="usp-grid">
+          <article><h3>Secure by design</h3><p>Clear privacy positioning, enterprise deployment options, and visible trust signals.</p></article>
+          <article><h3>Built for specialists</h3><p>Services are grouped by clinical specialty and practical diagnostic use case.</p></article>
+          <article><h3>Fast procurement</h3><p>Transparent plan cards, comparison, cart review, and guided checkout.</p></article>
+        </div>
+      </section>
+    </section>
+
+    <section id="products" class="page">
+      <div class="page-heading">
+        <p class="breadcrumb">Home &gt; Solutions</p>
+        <h1>AI Diagnostic SaaS Plans <span id="resultCount"></span></h1>
+      </div>
+
+      <div class="plp-layout">
+        <aside class="filters" aria-label="Product filters">
+          <h2>Filters</h2>
+          <label>Specialty
+            <select id="filterSpecialty">
+              <option value="all">All</option>
+              <option>Emergency</option>
+              <option>Radiology</option>
+              <option>Pathology</option>
+              <option>Cardiology</option>
+              <option>Hospital Ops</option>
+              <option>General Clinical</option>
+              <option>Oncology</option>
+              <option>Dermatology</option>
+              <option>Neurology</option>
+              <option>Laboratory</option>
+              <option>Critical Care</option>
+              <option>Pediatrics</option>
+              <option>Public Health</option>
+              <option>Surgery</option>
+            </select>
+          </label>
+          <label>Price
+            <select id="filterTier">
+              <option value="all">All</option>
+              <option value="lt1000">Less than €1,000</option>
+              <option value="1000to3000">€1,000 – €3,000</option>
+              <option value="gt3000">More than €3,000</option>
+            </select>
+          </label>
+          <label>Deployment
+            <select id="filterDeploy">
+              <option value="all">All</option>
+              <option>Cloud</option>
+              <option>Private Cloud</option>
+              <option>On-Premise</option>
+            </select>
+          </label>
+          <label>Sort by
+            <select id="sortProducts">
+              <option value="relevance">Relevance</option>
+              <option value="priceLow">Price low-high</option>
+              <option value="priceHigh">Price high-low</option>
+              <option value="rating">Best rating</option>
+            </select>
+          </label>
+          <button class="btn secondary full" id="resetFilters">Reset filters</button>
+        </aside>
+
+        <div>
+          <div id="activeChips" class="chips"></div>
+          <div id="productGrid" class="product-grid"></div>
+          <div class="pagination">
+            <button class="btn secondary">Previous</button>
+            <span>Page 1 of 1</span>
+            <button class="btn secondary">Next</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="productDetail" class="page">
+      <button class="back-btn" data-page="products">← Back to Solutions</button>
+      <p class="breadcrumb">Home &gt; Solutions &gt; <span id="pdpCrumb"></span></p>
+      <div class="pdp">
+        <div class="pdp-image">
+          <div class="image-placeholder" id="pdpIcon">AI</div>
+        </div>
+        <div class="pdp-info">
+          <p class="eyebrow" id="pdpSpecialty"></p>
+          <h1 id="pdpTitle"></h1>
+          <p class="rating" id="pdpRating"></p>
+          <p class="price" id="pdpPrice"></p>
+          <p id="pdpDesc"></p>
+          <div class="selectors">
+            <label>Deployment
+              <select id="pdpDeployment"></select>
+            </label>
+            <label>Seats
+              <select>
+                <option>5 users</option>
+                <option>20 users</option>
+                <option>50 users</option>
+                <option>Enterprise users</option>
+              </select>
+            </label>
+          </div>
+          <div class="pdp-quantity">
+            <span>Quantity</span>
+            <div class="pdp-qty-control">
+              <button type="button" id="pdpQtyDec">−</button>
+              <input id="pdpQty" type="number" min="1" value="1" aria-label="Product quantity" />
+              <button type="button" id="pdpQtyInc">+</button>
+            </div>
+          </div>
+          <div class="pdp-actions">
+            <button class="btn primary" id="pdpAdd">Add to Cart</button>
+            <button class="btn dark" id="buyNow">Buy Now</button>
+          </div>
+          <div class="policy-box">✓ 30-day onboarding support · ✓ Secure checkout · ✓ Clinical integration review included</div>
+        </div>
+      </div>
+
+      <div class="tabs">
+        <button class="tab active" data-tab="description">Description</button>
+        <button class="tab" data-tab="reviews">Reviews</button>
+        <button class="tab" data-tab="faq">FAQ</button>
+      </div>
+      <div id="tabContent" class="tab-content"></div>
+    </section>
+
+
+    <section id="about" class="page">
+      <div class="about-hero">
+        <p class="eyebrow">About ClinovaAI</p>
+        <h1>Clinical AI built for safer, faster diagnostic workflows.</h1>
+        <p class="hero-text">ClinovaAI is a B2B SaaS concept focused on helping hospitals, clinics, and diagnostic networks evaluate AI-supported diagnostic services through a clear, trustworthy, and professional procurement experience.</p>
+      </div>
+
+      <section class="section">
+        <h2>Our mission</h2>
+        <div class="usp-grid">
+          <article><h3>Support clinicians</h3><p>We design AI services as clinical decision-support tools, not replacements for healthcare professionals.</p></article>
+          <article><h3>Reduce diagnostic friction</h3><p>Our solutions are organized around real medical workflows: triage, imaging, pathology, cardiology, and operations.</p></article>
+          <article><h3>Build trust first</h3><p>Clear information, privacy positioning, secure checkout, and compliance signals help institutional buyers feel confident.</p></article>
+        </div>
+      </section>
+
+      <section class="section about-values">
+        <h2>What makes us different</h2>
+        <div class="value-list">
+          <div><strong>01</strong><span>Healthcare-specific SaaS plans</span></div>
+          <div><strong>02</strong><span>Transparent pricing and deployment options</span></div>
+          <div><strong>03</strong><span>GDPR-ready and enterprise-focused design</span></div>
+          <div><strong>04</strong><span>Workflow-first AI diagnostic support</span></div>
+        </div>
+      </section>
+    </section>
+
+    <section id="contact" class="page">
+      <div class="page-heading">
+        <p class="breadcrumb">Home &gt; Contact</p>
+        <h1>Contact Us</h1>
+        <p class="hero-text">Send a question about pricing, deployment, compliance, demos, or clinical integration.</p>
+      </div>
+
+      <div class="contact-layout">
+        <form id="contactForm" class="contact-form" novalidate>
+          <div class="form-card">
+            <h2>Ask a question</h2>
+
+            <label>Full name
+              <input name="name" placeholder="Your name" required />
+            </label>
+            <small class="contact-error"></small>
+
+            <label>Work email
+              <input name="email" type="email" placeholder="name@hospital.com" required />
+            </label>
+            <small class="contact-error"></small>
+
+            <label>Organization
+              <input name="organization" placeholder="Hospital / clinic / company" required />
+            </label>
+            <small class="contact-error"></small>
+
+            <label>Topic
+              <select name="topic" required>
+                <option value="">Choose a topic</option>
+                <option>Pricing</option>
+                <option>Demo request</option>
+                <option>Deployment</option>
+                <option>Compliance</option>
+                <option>Clinical integration</option>
+                <option>Other question</option>
+              </select>
+            </label>
+            <small class="contact-error"></small>
+
+            <label>Message
+              <textarea name="message" placeholder="Write your question here..." required></textarea>
+            </label>
+            <small class="contact-error"></small>
+
+            <button class="btn primary full" type="submit">Send Message</button>
+          </div>
+        </form>
+
+        <aside class="contact-card">
+          <h2>Contact details</h2>
+          <p><strong>Email:</strong> info@clinova.ai</p>
+          <p><strong>Phone:</strong> +353 (1) 123 4567</p>
+          <p><strong>Address:</strong><br>123 MedTech Boulevard<br>Dublin, Ireland</p>
+          <div class="policy-box">✓ Typical reply within 1 business day · ✓ B2B demo support · ✓ Procurement-friendly documentation</div>
+        </aside>
+      </div>
+    </section>
+
+
+
+    <section id="faq" class="page">
+      <div class="page-heading">
+        <p class="breadcrumb">Home &gt; FAQ</p>
+        <h1>Frequently Asked Questions</h1>
+        <p class="hero-text">Answers to common questions about ClinovaAI plans, deployment, compliance, checkout, and support.</p>
+      </div>
+
+      <div class="faq-layout">
+        <div class="faq-list">
+          <details open>
+            <summary>Is ClinovaAI a replacement for doctors?</summary>
+            <p>No. ClinovaAI is presented as clinical decision-support software. It is designed to support medical professionals, not replace clinical judgment.</p>
+          </details>
+
+          <details>
+            <summary>Who is the website designed for?</summary>
+            <p>The website is designed for B2B buyers such as hospitals, clinics, diagnostic networks, private medical groups, and healthcare innovation teams.</p>
+          </details>
+
+          <details>
+            <summary>Can the AI plans be deployed on-premise?</summary>
+            <p>Yes. Some plans support cloud, private cloud, and on-premise deployment. Each product card and product detail page shows the available deployment options.</p>
+          </details>
+
+          <details>
+            <summary>What happens after checkout?</summary>
+            <p>The checkout creates a procurement-style request. A clinical onboarding or sales specialist would normally contact the organization to confirm technical and legal requirements.</p>
+          </details>
+
+          <details>
+            <summary>Are the plans GDPR-ready?</summary>
+            <p>The website presents GDPR-ready positioning and privacy-focused workflows. In a real implementation, this would require proper legal, technical, and security review.</p>
+          </details>
+
+          <details>
+            <summary>Can I save products for later?</summary>
+            <p>Yes. Click the heart icon on a product card. Saved products appear inside the Account page under “Saved Products.”</p>
+          </details>
+
+          <details>
+            <summary>Can I ask a question before buying?</summary>
+            <p>Yes. Use the Contact page to submit a question about pricing, deployment, compliance, demos, or clinical integration.</p>
+          </details>
+        </div>
+
+        <aside class="faq-card">
+          <h2>Need more help?</h2>
+          <p>Contact ClinovaAI for questions about procurement, deployment, or clinical workflow integration.</p>
+          <button class="btn primary full" data-page="contact">Contact Us</button>
+        </aside>
+      </div>
+    </section>
+
+    <section id="privacy" class="page">
+      <div class="page-heading">
+        <p class="breadcrumb">Home &gt; Privacy Policy</p>
+        <h1>Privacy Policy</h1>
+        <p class="hero-text">This sample privacy policy explains how a B2B medical AI SaaS website may handle contact, account, cart, and procurement information.</p>
+      </div>
+
+      <div class="legal-page">
+        <section>
+          <h2>1. Information we collect</h2>
+          <p>ClinovaAI may collect business contact details such as name, work email, organization name, country, selected products, saved products, and messages submitted through the contact form.</p>
+        </section>
+
+        <section>
+          <h2>2. How we use information</h2>
+          <p>Information may be used to respond to questions, prepare demos, support procurement requests, improve the website experience, and provide relevant information about AI diagnostic SaaS plans.</p>
+        </section>
+
+        <section>
+          <h2>3. Medical and patient data</h2>
+          <p>This prototype does not collect real patient data. A real medical AI platform would need strict data governance, data processing agreements, access controls, security review, and compliance validation before processing any patient-related information.</p>
+        </section>
+
+        <section>
+          <h2>4. Cookies and analytics</h2>
+          <p>A real version of this website may use cookies or analytics tools to understand product interest, search behavior, and checkout friction. Users should be informed and given relevant choices where legally required.</p>
+        </section>
+
+        <section>
+          <h2>5. Data sharing</h2>
+          <p>Business information may be shared only with authorized internal teams or service providers needed to answer requests, support procurement, or deliver the service. It should not be sold to third parties.</p>
+        </section>
+
+        <section>
+          <h2>6. Security</h2>
+          <p>The website communicates secure checkout, privacy-focused workflows, and enterprise documentation. In a production environment, security controls should include encryption, access control, audit logs, vendor review, and incident response procedures.</p>
+        </section>
+
+        <section>
+          <h2>7. Your rights</h2>
+          <p>Depending on the user's location, users may have rights to access, correct, delete, restrict, or object to certain uses of their personal information.</p>
+        </section>
+
+        <section>
+          <h2>8. Contact</h2>
+          <p>For privacy questions, contact: privacy@clinova.ai</p>
+        </section>
+      </div>
+    </section>
+
+
+    <section id="cart" class="page">
+      <h1>Your Cart</h1>
+      <div class="cart-layout">
+        <div id="cartItems" class="cart-items"></div>
+        <aside class="summary">
+          <h2>Order Summary</h2>
+          <div class="summary-line"><span>Subtotal</span><strong id="subtotal">€0</strong></div>
+          <div class="summary-line"><span>Implementation</span><strong>FREE</strong></div>
+          <div class="summary-line"><span>Discount</span><strong id="discount">€0</strong></div>
+          <label>Promo code
+            <div class="promo-row">
+              <input id="promoInput" placeholder="CLINOVA10" />
+              <button class="btn secondary" id="applyPromo">Apply</button>
+            </div>
+          </label>
+          <div class="summary-line total"><span>Total</span><strong id="total">€0</strong></div>
+          <button class="btn primary full" data-page="checkout">Proceed to Checkout</button>
+          <p class="trust-note">🔒 Secure checkout · Visa · Mastercard · PayPal · 30-day onboarding support</p>
+        </aside>
+      </div>
+    </section>
+
+
+
+
+    <section id="checkout" class="page">
+      <h1>Checkout</h1>
+      <div class="checkout-steps">
+        <span class="done">1 Cart</span>
+        <span class="active-step">2 Billing</span>
+        <span>3 Payment</span>
+        <span>4 Confirm</span>
+      </div>
+
+      <form id="checkoutForm" class="checkout-form billing-only-form" novalidate>
+        <div class="form-card">
+          <h2>Billing / Invoicing Information</h2>
+          <p class="muted">First choose who the invoice is for. Then complete the invoicing details or select a saved invoicing address.</p>
+
+          <div class="invoice-type-box">
+            <label class="invoice-type-option">
+              <input type="radio" name="invoiceType" value="Business" required />
+              <span><strong>Business</strong><small>Invoice to a company, clinic, hospital, or organization.</small></span>
+            </label>
+            <label class="invoice-type-option">
+              <input type="radio" name="invoiceType" value="Private Person" required />
+              <span><strong>Private person</strong><small>Invoice to an individual person.</small></span>
+            </label>
+          </div>
+          <small class="error-msg" id="invoiceTypeError"></small>
+
+          <div id="billingDetails" class="billing-details hidden-billing-fields">
+            <label>Use saved invoicing address
+              <select id="savedInvoiceSelect">
+                <option value="">Choose saved invoicing information or enter new details</option>
+              </select>
+            </label>
+            <small class="error-msg"></small>
+
+            <label>Work email
+              <input name="email" type="email" placeholder="doctor@hospital.com" required />
+            </label>
+            <small class="error-msg"></small>
+
+            <label>Company / person name
+              <input name="company" placeholder="Example Medical Center or John Smith" required />
+            </label>
+            <small class="error-msg"></small>
+
+            <div id="cuiFieldGroup">
+              <label>CUI / Fiscal Identification Code
+                <input name="cui" placeholder="RO12345678" required />
+              </label>
+              <small class="error-msg"></small>
+            </div>
+
+            <label>Country
+              <input name="country" placeholder="Romania" required />
+            </label>
+            <small class="error-msg"></small>
+
+            <label>Billing address
+              <input name="billingAddress" placeholder="Street, number, city, postal code" required />
+            </label>
+            <small class="error-msg"></small>
+
+            <label>Billing contact
+              <input name="billing" placeholder="Finance department or personal contact" required />
+            </label>
+            <small class="error-msg"></small>
+
+            <button class="btn primary full" type="button" id="goToPayment">Continue to Payment Method</button>
+          </div>
+        </div>
+      </form>
+    </section>
+
+
+    <section id="payment" class="page">
+      <h1>Payment</h1>
+      <div class="checkout-steps">
+        <span class="done">1 Cart</span>
+        <span class="done">2 Billing</span>
+        <span class="active-step">3 Payment</span>
+        <span>4 Confirm</span>
+      </div>
+
+      <form id="paymentForm" class="payment-only-form" novalidate>
+        <div class="form-card payment-card" id="paymentStep">
+          <h2>Payment Method</h2>
+          <p class="muted">Choose how your organization wants to pay.</p>
+
+          <label class="payment-option">
+            <input type="radio" name="paymentMethod" value="Online Banking" required />
+            <span>
+              <strong>Online banking</strong>
+              <small>Easy and safe, provided by Revolut Business secure payment infrastructure.</small>
+            </span>
+          </label>
+
+          <label class="payment-option">
+            <input type="radio" name="paymentMethod" value="Bank Transfer" required />
+            <span>
+              <strong>Bank transfer</strong>
+              <small>Receive invoice details and complete the payment from your organization’s bank account.</small>
+            </span>
+          </label>
+          <small class="error-msg" id="paymentError"></small>
+
+          <div class="payment-actions">
+            <button class="btn secondary" type="button" data-page="checkout">← Back to Billing</button>
+            <button class="btn primary" type="submit">Place Order</button>
+          </div>
+          <p class="trust-note">🔒 SSL secured · Invoice-ready procurement · GDPR-ready B2B checkout</p>
+        </div>
+      </form>
+    </section>
+
+
+
+    <section id="changePassword" class="page">
+      <div class="security-page">
+        <h1>Change Password</h1>
+        <p class="muted">Create a new secure password for your ClinovaAI account.</p>
+        <form id="changePasswordForm" class="form-card" novalidate>
+          <label>Current password
+            <input name="currentPassword" type="password" required minlength="4" />
+          </label>
+          <small class="error-msg"></small>
+          <label>New password
+            <input name="newPassword" type="password" required minlength="4" />
+          </label>
+          <small class="error-msg"></small>
+          <label>Confirm new password
+            <input name="confirmNewPassword" type="password" required minlength="4" />
+          </label>
+          <small class="error-msg"></small>
+          <button class="btn primary full" type="submit">Change Password</button>
+          <button class="btn secondary full" type="button" data-page="account">Cancel</button>
+        </form>
+      </div>
+    </section>
+
+    <section id="passwordChanged" class="page confirmation">
+      <div class="success-mark">✓</div>
+      <h1>Password changed</h1>
+      <p>Your password was changed successfully. A confirmation email was sent to your account email address.</p>
+      <button class="btn primary" data-page="account">Back to My Account</button>
+    </section>
+
+    <section id="deleteAccountConfirm" class="page">
+      <div class="security-page">
+        <div class="form-card delete-warning">
+          <h1>Delete Account</h1>
+          <p>You are about to delete your ClinovaAI account. This action will log you out and remove your saved account information from this prototype session.</p>
+          <div class="account-actions">
+            <button class="btn danger" id="confirmDeleteAccountBtn">Yes, Delete My Account</button>
+            <button class="btn secondary" data-page="account">Cancel</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="return" class="page">
+      <div class="page-heading">
+        <p class="breadcrumb">Home &gt; Return Request</p>
+        <h1>Return Request Form</h1>
+        <p class="hero-text">Submit a return or cancellation request for a purchased ClinovaAI plan.</p>
+      </div>
+      <form id="returnForm" class="return-form form-card" novalidate>
+        <label>Order ID
+          <input name="orderId" id="returnOrderId" placeholder="CLN-2026-1234" required />
+        </label>
+        <small class="error-msg"></small>
+        <label>Work email
+          <input name="returnEmail" type="email" placeholder="name@hospital.com" required />
+        </label>
+        <small class="error-msg"></small>
+        <label>Product / plan
+          <input name="returnProduct" placeholder="Radiology Assist Core" required />
+        </label>
+        <small class="error-msg"></small>
+        <label>Reason for return
+          <select name="returnReason" required>
+            <option value="">Choose reason</option>
+            <option>Wrong plan selected</option>
+            <option>Duplicate order</option>
+            <option>Procurement approval failed</option>
+            <option>Deployment requirements changed</option>
+            <option>Other</option>
+          </select>
+        </label>
+        <small class="error-msg"></small>
+        <label>Additional details
+          <textarea name="returnDetails" placeholder="Explain your request..." required></textarea>
+        </label>
+        <small class="error-msg"></small>
+        <button class="btn primary full" type="submit">Submit Return Request</button>
+      </form>
+    </section>
+
+
+    <section id="confirmation" class="page confirmation">
+      <div class="success-mark">✓</div>
+      <h1>Order confirmed</h1>
+      <p>Your Clinova AI procurement request was created successfully.</p>
+      <p>A confirmation email with the order details will be sent to the email address used during checkout.</p>
+      <p><strong>Order ID:</strong> CLN-2026-0429</p>
+      <button class="btn primary" data-page="account">Go to Account</button>
+    </section>
+
+    <section id="account" class="page">
+      <h1>Account Dashboard</h1>
+      <div id="accountStatus" class="account-status"></div>
+
+      <section class="account-section">
+        <h2>Saved Invoicing Information</h2>
+        <p class="muted">Save invoicing information for companies or private persons and reuse it at checkout.</p>
+        <form id="invoiceAddressForm" class="account-form" novalidate>
+          <div class="form-row">
+            <label>Type
+              <select name="type" required>
+                <option value="">Choose type</option>
+                <option>Business</option>
+                <option>Private Person</option>
+              </select>
+            </label>
+            <label>Name
+              <input name="name" placeholder="Company or person name" required />
+            </label>
+          </div>
+          <div class="form-row">
+            <label>CUI / Fiscal code
+              <input name="cui" placeholder="RO12345678" required />
+            </label>
+            <label>Country
+              <input name="country" placeholder="Romania" required />
+            </label>
+          </div>
+          <label>Billing address
+            <input name="address" placeholder="Street, number, city, postal code" required />
+          </label>
+          <label>Billing contact / phone
+            <input name="contact" placeholder="Finance department or phone number" required />
+          </label>
+          <button class="btn primary" type="submit">Save Invoicing Information</button>
+        </form>
+        <div id="invoiceAddressesList" class="invoice-addresses-list"></div>
+      </section>
+      <div class="dashboard-grid">
+        <article class="dash-card"><h2>Active plans</h2><p id="activePlans">No active plans yet.</p></article>
+        <article class="dash-card"><h2>Support</h2><p>Priority clinical onboarding available after purchase.</p></article>
+      </div>
+
+      <section class="saved-section">
+        <h2>Past Orders</h2>
+        <p class="muted">Completed procurement orders appear here.</p>
+        <div id="pastOrdersList" class="orders-list"></div>
+      </section>
+
+      <section class="saved-section">
+        <h2>Saved Products</h2>
+        <p class="muted">Products saved with the heart button appear here.</p>
+        <div id="savedProductsGrid" class="product-grid"></div>
+      </section>
+
+
+
+
+
+
+      <section class="account-section">
+        <h2>Communication Preferences</h2>
+        <div class="preferences-grid">
+          <div class="preference-card">
+            <h3>Email notifications</h3>
+            <label><input type="checkbox" checked /> Order updates</label>
+            <label><input type="checkbox" /> Community updates</label>
+            <label><input type="checkbox" /> Newsletters</label>
+            <label><input type="checkbox" /> Deals and promotions</label>
+          </div>
+          <div class="preference-card">
+            <h3>Phone contact permission</h3>
+            <label><input type="checkbox" /> Order updates</label>
+            <label><input type="checkbox" /> Community updates</label>
+            <label><input type="checkbox" /> Newsletters</label>
+            <label><input type="checkbox" /> Deals and promotions</label>
+          </div>
+        </div>
+        <button class="btn secondary" id="savePreferencesBtn">Save Preferences</button>
+      </section>
+
+
+
+      <section class="account-section danger-zone">
+        <h2>Account Security</h2>
+        <div class="account-actions">
+          <button class="btn secondary" data-page="changePassword">Change Password</button>
+          <button class="btn danger" id="deleteAccountBtn">Delete Account</button>
+        </div>
+      </section>
+    </section>
+    <section id="search" class="page">
+      <h1>Search Results</h1>
+      <p id="searchText"></p>
+      <div id="searchGrid" class="product-grid"></div>
+    </section>
+  </main>
+
+
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="#home" class="logo footer-logo" data-page="home">Clinova<span>AI</span></a>
+        <p>AI-powered diagnostic SaaS solutions for hospitals, clinics, and medical networks.</p>
+        <div class="social-row">
+          <span>in</span><span>X</span><span>▶</span><span>@</span>
+        </div>
+      </div>
+
+      <div>
+        <h3>Products</h3>
+        <a href="#products" data-page="products">All Solutions</a>
+        <a href="#products" data-page="products">Triage AI Starter</a>
+        <a href="#products" data-page="products">Radiology Assist</a>
+        <a href="#products" data-page="products">Pathology Insight</a>
+        <a href="#products" data-page="products">Enterprise Suite</a>
+      </div>
+
+      <div>
+        <h3>Company</h3>
+        <a href="#about" data-page="about">About Us</a>
+        <a href="#">Careers</a>
+        <a href="#">Partners</a>
+        <a href="#">News & Press</a>
+        <a href="#contact" data-page="contact">Contact Us</a>
+      </div>
+
+      <div>
+        <h3>Resources</h3>
+        <a href="#">Documentation</a>
+        <a href="#">Clinical Studies</a>
+        <a href="#">Webinars</a>
+        <a href="#">Help Center</a>
+        <a href="#">Security Center</a>
+      </div>
+
+      <div>
+        <h3>Legal</h3>
+        <a href="#privacy" data-page="privacy">Privacy Policy</a>
+        <a href="#privacy" data-page="privacy">Terms of Service</a>
+        <a href="#privacy" data-page="privacy">Data Processing Agreement</a>
+        <a href="#">Cookie Policy</a>
+        <a href="#">Security</a>
+      </div>
+
+      <div>
+        <h3>Contact</h3>
+        <p>123 MedTech Boulevard<br>Dublin, Ireland</p>
+        <p>info@clinova.ai</p>
+        <p>+353 (1) 123 4567</p>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>© 2026 ClinovaAI. All rights reserved.</span>
+      <span>GDPR-ready · HIPAA-ready · ISO 27001 aligned</span>
+    </div>
+  </footer>
+
+
+  <div id="toast" class="toast hidden" role="status"></div>
+  <script src="script.js"></script>
+</body>
+</html>
